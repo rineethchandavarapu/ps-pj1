@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="orange-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <linearGradient id="blue-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" rx="40" fill="#ffffff"/>
+
+  <!-- Disintegrating Pixel Squares top-left -->
+  <rect x="35" y="45" width="10" height="10" fill="#f97316" rx="2" />
+  <rect x="50" y="35" width="12" height="12" fill="#f97316" rx="2" />
+  <rect x="40" y="60" width="8" height="8" fill="#ea580c" rx="1.5" />
+  <rect x="55" y="52" width="14" height="14" fill="#f97316" rx="2.5" />
+  <rect x="62" y="38" width="8" height="8" fill="#ea580c" rx="1.5" />
+
+  <!-- Shutter Lens Circle Outer Path -->
+  <g transform="translate(100, 105) scale(0.85)">
+    <!-- Orange Top-Left Blades -->
+    <path d="M-40,-50 C-10,-75 35,-65 50,-40 C20,-20 -20,-10 -40,-50 Z" fill="url(#orange-grad)" />
+    <path d="M-60,-20 C-45,-55 -10,-60 10,-35 C-10,-10 -40,10 -60,-20 Z" fill="url(#orange-grad)" />
+
+    <!-- Blue Bottom-Right Blades -->
+    <path d="M50,-10 C65,25 45,65 10,60 C0,30 20,-10 50,-10 Z" fill="url(#blue-grad)" />
+    <path d="M20,60 C-20,65 -55,45 -50,10 C-20,0 20,20 20,60 Z" fill="url(#blue-grad)" />
+    <path d="M-30,35 C-60,10 -50,-30 -20,-40 C-10,-10 -10,20 -30,35 Z" fill="url(#blue-grad)" />
+  </g>
+</svg>
